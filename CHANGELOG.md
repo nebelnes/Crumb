@@ -1,5 +1,8 @@
 # Change log
 
+## 2026-12-20 — Sauerkraut
+- New category **Ferments** with **Sauerkraut**: cabbage = 100 %, carrot 7.5 %, salt 2 %, caraway 0.35 %, plus a 2 % top-up brine note. Draft; proportions from the chat, not a book.
+
 ## 2026-11-03 — Baguettes and lean breads (Modernist Bread, Recipes I)
 - New category **Lean breads** with 7 recipes and 37 photos from the book.
 - **Baguette / French lean bread**, three tabs: *Baguette* (Master on poolish, Modernist with vacuum autolyse, A-Plus with corn flour and levain, Direct), *Flavors* (20 % whole wheat, toasted flour, soy sauce, orange juice, seeded) and *Purees* (sunchoke, Niçoise olive, pumpkin, candied chestnut, raspberry, poi). Every version has the shape sizes, proof times at 27 °C and 21 °C, the finger test and the home-oven bake times from the book's table.

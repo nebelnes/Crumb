@@ -1,0 +1,147 @@
+{
+  "id": "sauerkraut",
+  "name": {
+    "en": "Sauerkraut",
+    "ru": "Квашеная капуста",
+    "orig": "Квашеная капуста"
+  },
+  "category": "Ferments",
+  "category_ru": "Ферментация",
+  "tags": [
+    "ferment",
+    "cabbage",
+    "lacto-fermentation"
+  ],
+  "tags_ru": [
+    "ферментация",
+    "капуста",
+    "молочнокислое брожение"
+  ],
+  "status": "draft",
+  "source": {
+    "type": "text",
+    "title": "Claude chat (general proportions)",
+    "title_ru": "Чат с Claude (общие пропорции)"
+  },
+  "yield": {
+    "mode": "total",
+    "allowPieces": false,
+    "total": 1100,
+    "pieces": 1,
+    "pieceWeight": 1100,
+    "loss": 0,
+    "slider": {
+      "min": 300,
+      "max": 10000,
+      "step": 50
+    },
+    "label": "Total weight",
+    "label_ru": "Общий вес",
+    "hint": "1 kg of cabbage ≈ 1.1 kg total.",
+    "hint_ru": "1 кг капусты ≈ 1,1 кг всей массы."
+  },
+  "stages": [
+    {
+      "name": "Cabbage",
+      "name_ru": "Капуста",
+      "time": "4–7 days",
+      "temp": "18–22 °C",
+      "time_ru": "4–7 дней",
+      "ingredients": [
+        {
+          "en": "White cabbage, shredded (cored)",
+          "ru": "Капуста белокочанная, нашинкованная (без кочерыжки)",
+          "orig": "Капуста белокочанная, нашинкованная (без кочерыжки)",
+          "pct": 100.0,
+          "flour": false,
+          "water": 0,
+          "note": "scaling base (100 %)",
+          "note_ru": "база расчёта (100 %)"
+        },
+        {
+          "en": "Carrot, coarsely grated",
+          "ru": "Морковь, тёртая на крупной тёрке",
+          "orig": "Морковь, тёртая на крупной тёрке",
+          "pct": 7.5,
+          "flour": false,
+          "water": 0
+        },
+        {
+          "en": "Salt, non-iodized",
+          "ru": "Соль без йода",
+          "orig": "Соль без йода",
+          "pct": 2.0,
+          "flour": false,
+          "water": 0
+        },
+        {
+          "en": "Caraway seeds, whole",
+          "ru": "Тмин, целый",
+          "orig": "Тмин, целый",
+          "pct": 0.35,
+          "flour": false,
+          "water": 0
+        },
+        {
+          "en": "Bay leaf, black peppercorns",
+          "ru": "Лавровый лист, чёрный перец горошком",
+          "orig": "Лавровый лист, чёрный перец горошком",
+          "pct": 0,
+          "flour": false,
+          "water": 0,
+          "asNeeded": true,
+          "note": "to taste",
+          "note_ru": "по вкусу"
+        }
+      ]
+    },
+    {
+      "name": "Top-up brine (if short of juice)",
+      "name_ru": "Долив (если мало сока)",
+      "topping": true,
+      "note": "2 % brine: 20 g salt per 1 l boiled-and-cooled or filtered water. Add only enough to cover the cabbage by 2–3 cm.",
+      "note_ru": "Рассол 2 %: 20 г соли на 1 л кипячёной остывшей или фильтрованной воды. Доливать, чтобы покрыть капусту на 2–3 см.",
+      "ingredients": [
+        {
+          "en": "Water",
+          "ru": "Вода",
+          "orig": "Вода",
+          "pct": 0,
+          "flour": false,
+          "water": 1,
+          "asNeeded": true
+        },
+        {
+          "en": "Salt (2 % of the water)",
+          "ru": "Соль (2 % от воды)",
+          "orig": "Соль (2 % от воды)",
+          "pct": 0,
+          "flour": false,
+          "water": 0,
+          "asNeeded": true
+        }
+      ]
+    }
+  ],
+  "method": [
+    "Shred the cabbage 1.5–3 mm thick, across the ribs.",
+    "Rub the cabbage with the salt and let it stand 10–15 min until it gives juice; mix in the carrot and caraway.",
+    "Pack firmly in 5–7 cm layers until juice rises and no air pockets remain — firm, but don't mash it.",
+    "Keep the cabbage under the brine with a weight (a water-filled bag for a jar). If juice is short after a day, top up with 2 % brine.",
+    "Ferment at 18–22 °C for 4–7 days (15–18 °C: 1–3 weeks). Stand the jar in a bowl — it overflows.",
+    "Every day poke down to the bottom with a wooden stick to release gas, and skim the foam. Taste from day 3.",
+    "Ready when bubbling has nearly stopped, the brine clears and it's pleasantly sour and crunchy. Move to the fridge (0–4 °C); keeps for months under brine."
+  ],
+  "method_ru": [
+    "Нашинковать капусту толщиной 1,5–3 мм, поперёк прожилок.",
+    "Перетереть капусту с солью, дать постоять 10–15 мин, пока не пустит сок; смешать с морковью и тмином.",
+    "Утрамбовать слоями по 5–7 см, пока не выступит сок и не уйдёт воздух, — плотно, но не в кашу.",
+    "Держать капусту под рассолом с гнётом (для банки — пакет с водой). Если через сутки сока мало, долить рассол 2 %.",
+    "Ферментировать при 18–22 °C 4–7 дней (при 15–18 °C — 1–3 недели). Банку ставить в миску — рассол переливается.",
+    "Каждый день протыкать деревянной палочкой до дна, чтобы вышли газы, и снимать пену. Пробовать с 3-го дня.",
+    "Готова, когда пузырьков почти нет, рассол посветлел, вкус приятно кислый и капуста хрустит. Убрать в холодильник (0–4 °C); под рассолом хранится месяцами."
+  ],
+  "notes": "Not a dough: cabbage is the 100 % base. Ranges: salt 2–2.5 % (below 1.5 % it goes soft and may spoil, above 3 % it's too salty and ferments slowly), carrot 5–10 %, caraway 0.2–0.6 %. Weigh the cabbage after trimming and coring. Above 25 °C it softens and can smell off.",
+  "notes_ru": "Это не тесто: за 100 % взята капуста. Диапазоны: соль 2–2,5 % (меньше 1,5 % — размякнет и может испортиться, больше 3 % — пересолено и медленно бродит), морковь 5–10 %, тмин 0,2–0,6 %. Капусту взвешивать после чистки, без кочерыжки. Выше 25 °C размякает, может появиться неприятный запах.",
+  "noFlour": true
+}
